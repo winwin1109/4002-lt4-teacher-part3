@@ -204,39 +204,6 @@
             .document-container { padding: 30px 20px; margin-top: 120px; }
             .instruction-header { flex-direction: column; align-items: flex-start; }
             .score-display { margin-left: 0; margin-top: 10px; width: 100%; justify-content: center; box-sizing: border-box; }
-            
-            /* 表格區塊化 */
-            table.custom-table, table.custom-table tbody, table.custom-table tr, table.custom-table th, table.custom-table td {
-                display: block; width: 100% !important; box-sizing: border-box;
-            }
-            table.custom-table thead { display: none; } /* 隱藏原本的表頭，改用視覺層次區分 */
-            table.custom-table tr { margin-bottom: 15px; border: 2px solid var(--border-color); border-radius: 10px; overflow: hidden; }
-            table.custom-table td { padding: 15px; border-bottom: 1px dashed #edf2f7; }
-            
-            /* 針對不同頁面的表格微調 (利用 nth-child 加入虛擬表頭提示) */
-            /* 3.1 結構與格式 (前導段/主體/收束段) */
-            #page4 table.custom-table:nth-of-type(1) td:nth-child(1)::before { content: "【前導段】"; color: #e17055; font-weight: bold; display: block; margin-bottom: 5px; }
-            #page4 table.custom-table:nth-of-type(1) td:nth-child(2)::before { content: "【主體】"; color: #0984e3; font-weight: bold; display: block; margin-bottom: 5px; }
-            #page4 table.custom-table:nth-of-type(1) td:nth-child(3)::before { content: "【收束段】"; color: #e84393; font-weight: bold; display: block; margin-bottom: 5px; }
-            
-            #page4 table.custom-table:nth-of-type(2) td:nth-child(1)::before { content: "【結構】"; color: #0984e3; font-weight: bold; display: block; margin-bottom: 5px; }
-            #page4 table.custom-table:nth-of-type(2) td:nth-child(2)::before { content: "【段落】"; color: #0984e3; font-weight: bold; display: block; margin-bottom: 5px; }
-            #page4 table.custom-table:nth-of-type(2) td:nth-child(3)::before { content: "【重點內容】"; color: #0984e3; font-weight: bold; display: block; margin-bottom: 5px; }
-
-            /* 3.3.1 賣點與好處 */
-            #page5 table.custom-table:nth-of-type(2) td:nth-child(2)::before { content: "【賣點】"; color: #e17055; font-weight: bold; display: block; margin-bottom: 5px; }
-            #page5 table.custom-table:nth-of-type(2) td:nth-child(3)::before { content: "【好處】"; color: #0984e3; font-weight: bold; display: block; margin-bottom: 5px; }
-            
-            /* 3.3.2 AIDCA */
-            #page5 table.custom-table:nth-of-type(3) td:nth-child(2)::before { content: "【推廣要素】"; color: #00b894; font-weight: bold; display: block; margin-bottom: 5px; }
-            #page5 table.custom-table:nth-of-type(3) td:nth-child(3)::before { content: "【原因說明】"; color: #2d3436; font-weight: bold; display: block; margin-bottom: 5px; }
-
-            /* 3.4 綜合練習 寫作要素表 (保留橫向滾動，因為有很多輸入框) */
-            #page8 table.custom-table { display: block; overflow-x: auto; white-space: nowrap; }
-            #page8 table.custom-table thead { display: table-header-group; }
-            #page8 table.custom-table tbody { display: table-row-group; }
-            #page8 table.custom-table tr { display: table-row; margin-bottom: 0; border: none; border-radius: 0; overflow: visible;}
-            #page8 table.custom-table th, #page8 table.custom-table td { display: table-cell; width: auto !important; border-bottom: 2px dashed #edf2f7; }
         }
 
         /* 針對小型螢幕 (iPhone, Android 手機直向) */
